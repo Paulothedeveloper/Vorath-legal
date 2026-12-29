@@ -1,23 +1,13 @@
-# Vorath — páginas legais
+# Vorath: paginas legais
 
-Documentos legais públicos do app **Vorath** (RPG de mesa solo no celular, com um Mestre de IA que narra e conduz a aventura).
+Os documentos legais vigentes do app **Vorath RPG** (RPG de mesa solo, Mestre conduzido por IA; Android na Google Play, iOS em breve) ficam no site oficial. Esta pagina do GitHub Pages so redireciona para eles, para que links antigos nao mostrem texto desatualizado.
 
-Servidos via GitHub Pages:
+| Documento | PT | EN |
+|---|---|---|
+| Privacidade | https://vorath-8199b.web.app/privacidade | https://vorath-8199b.web.app/privacy |
+| Termos | https://vorath-8199b.web.app/termos | https://vorath-8199b.web.app/terms |
+| Suporte | https://vorath-8199b.web.app/suporte | |
 
-- https://paulothedeveloper.github.io/Vorath-legal/
-- https://paulothedeveloper.github.io/Vorath-legal/privacidade.html
-- https://paulothedeveloper.github.io/Vorath-legal/termos.html
+Redirecionamentos servidos por GitHub Pages: https://paulothedeveloper.github.io/Vorath-legal/ (+ `privacidade.html`, `termos.html`).
 
-## Estrutura
-
-- `index.html` — índice com links
-- `privacidade.html` — Política de Privacidade (PT-BR + EN)
-- `termos.html` — Termos de Uso (PT-BR + EN)
-
-## Sobre o Vorath
-
-RPG solo guiado por um **Mestre de IA**: você cria o personagem, escolhe o mundo e joga sessões narrativas onde a IA conduz a história, os NPCs e as consequências. Feito em Flutter, disponível em teste fechado.
-
-## Contato
-
-contato@paulocodex.com
+Contato: contato@paulocodex.com
